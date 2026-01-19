@@ -1,0 +1,86 @@
+/* ---------- Global Styles (Cascading Behavior) ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Important for box model */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ---------- Reusable Utility Classes ---------- */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.section-box {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* ---------- Header ---------- */
+header {
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ---------- Navigation (Flexbox) ---------- */
+nav ul {
+    list-style: none;
+    display: flex;                 /* Enables Flexbox */
+    justify-content: center;       /* Centers links horizontally */
+    align-items: center;           /* Aligns links vertically */
+    gap: 20px;
+    background-color: #334155;
+    padding: 12px;
+    margin-bottom: 30px;
+}
+
+/* ---------- About Section (Flexbox) ---------- */
+.about-content {
+    display: flex;                 /* Places image and text side by side */
+    align-items: center;           /* Vertically centers content */
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;               /* Moves items to next line on small screens */
+}
+
+/* ---------- Education & Skills Layout (Flexbox) ---------- */
+#education ul, #skills ul {
+    display: flex;                 /* Aligns list items in a row */
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;               /* Makes layout responsive */
+}
+
+/* ---------- Footer ---------- */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1e293b;
+    color: white;
+    margin-top: 30px;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;    /* Stacks navigation vertically */
+    }
+
+    .about-content {
+        flex-direction: column;    /* Stacks image and text vertically */
+        text-align: center;
+    }
+}
